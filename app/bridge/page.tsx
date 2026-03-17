@@ -1,6 +1,6 @@
 'use client'
-import Navbar from'@/components/layout/Navbar'
-import Footer from'@/components/layout/Footer'
+import Navbar from'../../components/layout/Navbar'
+import Footer from'../../components/layout/Footer'
 import Link from'next/link'
 export default function Page(){return(
 <div className="min-h-screen bg-[#060608] grid-bg">

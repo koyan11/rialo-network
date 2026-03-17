@@ -4,7 +4,7 @@ import Link from'next/link'
 import{usePathname}from'next/navigation'
 import{motion,AnimatePresence}from'framer-motion'
 import{Zap,ChevronDown,Wallet,Menu,X,TrendingUp}from'lucide-react'
-import{useAppStore}from'@/store'
+import{useAppStore}from'../../store'
 const navLinks=[{href:'/staking',label:'Staking',icon:'⚡'},{href:'/swap',label:'Swap',icon:'🔄'},{href:'/bridge',label:'Bridge',icon:'🌉'},{href:'/rewards',label:'Rewards',icon:'🎁'},{href:'/learn',label:'Learn',icon:'📚'}]
 const networks=['ETH','BSC','MATIC'] as const
 const nc:Record<string,string>={ETH:'#627EEA',BSC:'#F3BA2F',MATIC:'#8247E5'}
